@@ -41,3 +41,7 @@
 
 - [PlayTools #193](https://github.com/PlayCover/PlayTools/pull/193)：麦克风权限同步，以及对这个问题的早期分析
 - [PlayCover-JKChess-Microphone-Fix](https://github.com/yihao97/PlayCover-JKChess-Microphone-Fix)：旧版本的二进制补丁
+
+## 许可证
+
+[MIT](LICENSE)
